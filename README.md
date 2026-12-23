@@ -25,7 +25,7 @@ Manual & API testing · Python automation · AI-assisted QA
 | --- | --- |
 | [SELENIUM](https://github.com/YanaPysetska/SELENIUM) | UI test automation with Selenium WebDriver and Python |
 | [PYTHON](https://github.com/YanaPysetska/PYTHON) | Python fundamentals and practice tasks |
-| LLM testing *(in progress)* | Tests and evals for an app built on the Claude API |
+| [LLM](https://github.com/YanaPysetska/LLM) | Testing and evaluating LLM apps built on the Claude API: test case generation graded by a code grader and an LLM grader |
  
 ## Experience highlights
  
